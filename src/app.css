@@ -1,0 +1,56 @@
+#root {
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  justify-items: center;
+}
+
+h1 {
+  text-align: center;
+  margin: 0;
+}
+
+.triangle {
+  aspect-ratio: 1 / sin(60deg);
+}
+
+.hexagon {
+  aspect-ratio: cos(30deg);
+  clip-path: polygon(50% 0%, 0% 25%, 0% 75%, 50% 100%, 100% 75%, 100% 25%);
+}
+
+.color-grid {
+  position: relative;
+  width: min(90vh, 90vw);
+  max-width: 1200px;
+}
+
+#info-box {
+  position: absolute;
+  top: 5vh;
+  left: 5vw;
+  text-align: left;
+  display: grid;
+  row-gap: 16px;
+}
+
+#control-box {
+  position: absolute;
+  top: 5vh;
+  right: 5vw;
+  text-align: right;
+  display: grid;
+  row-gap: 16px;
+}
+
+#copyright {
+  position: absolute;
+  bottom: 1vh;
+  left: 5vw;
+}
